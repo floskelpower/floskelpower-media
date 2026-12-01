@@ -1,0 +1,135 @@
+<!doctype html>
+<!--
+  RECHTLICH PRÜFEN LASSEN.
+  Entwurf vom 01.12.2026, keine Rechtsberatung. Vor oder kurz nach dem Livegang anwaltlich prüfen lassen.
+  Vor dem Hochladen alle Platzhalter in doppelten geschweiften Klammern ersetzen (Gegenprobe: docs/SETUP_CHECKLISTE.md, Abschnitt B).
+  Diese Seite ist auch die Datenschutz-URL der Meta-App; der Abschnitt #loeschung dient als Anleitung zur Datenlöschung.
+
+  Offene Punkte für die Prüfung:
+  1. Insights: Deckt Metas „Page Insights Controller Addendum“ Instagram-Profile ausdrücklich ab? Die DSK hält die Vereinbarung für unzureichend.
+     VG Köln, 17.07.2025, 13 K 1419/23 (nicht rechtskräftig, Berufung OVG NRW 16 A 2354/25) verneinte eine gemeinsame Verantwortung.
+  2. GitHub: Teilnahme am EU-U.S. Data Privacy Framework laut GitHub-Datenschutzerklärung (abgerufen 01.12.2026). Eintrag auf dataprivacyframework.gov prüfen.
+     Rolle von GitHub (Auftragsverarbeiter oder eigener Verantwortlicher) für die Pages-Protokolle klären.
+  3. Meta-Anzeigen (Dezember 2026): gemeinsame Verantwortung beim Targeting nach EDSA-Leitlinien 8/2020?
+  4. KI-Anbieter: Nennung von Anthropic gewollt? Es werden keine personenbezogenen Daten eingegeben.
+  5. Speicherdauer der Insights-Snapshots und der Kontaktanfragen konkret festlegen.
+-->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz · Floskelpower</title>
+<style>
+  :root { --sand: #E7DCCC; --ink: #282018; --green: #3C604A; --card: #FFFDF7; color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--sand); color: var(--ink); font-family: "DejaVu Serif", "Bitstream Vera Serif", Georgia, "Times New Roman", serif; font-size: 1.0625rem; line-height: 1.6; }
+  main, footer { max-width: 40rem; margin: 0 auto; padding: 0 1rem; }
+  main { padding-top: 2.5rem; padding-bottom: 2rem; }
+  .label { font-family: "DejaVu Sans", "Bitstream Vera Sans", Verdana, Arial, sans-serif; font-size: .8rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--green); margin: 0; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: .3rem 0 1.5rem; }
+  h2 { font-size: 1.15rem; margin: 2.2rem 0 .4rem; }
+  h3 { font-size: 1rem; margin: 1.4rem 0 .3rem; }
+  p, address, ul { margin: 0 0 .8rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .3rem; }
+  address { font-style: normal; }
+  a { color: var(--green); text-underline-offset: 2px; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .box { background: var(--card); border: 2px solid var(--ink); padding: .9rem 1rem; margin: 1rem 0; }
+  .box p:last-child { margin-bottom: 0; }
+  footer { border-top: 4px double var(--ink); padding-top: 1rem; padding-bottom: 2.5rem; }
+  footer a { margin-right: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+  <!-- RECHTLICH PRÜFEN LASSEN -->
+  <p class="label">Floskelpower</p>
+  <h1>Datenschutz&shy;erklärung</h1>
+
+  <h2 id="verantwortlich">1. Wer verantwortlich ist</h2>
+  <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+  <address>
+    JuMa GbR, vertreten durch die Gesellschafter Max Düren und Julian Schenk<br>
+    c/o flexdienst – #22661<br>
+    Kurt-Schumacher-Straße 74<br>
+    67663 Kaiserslautern, Deutschland<br>
+    E-Mail: <a href="mailto:floskelpower@gmail.com">floskelpower@gmail.com</a>
+  </address>
+  <p>Einen Datenschutzbeauftragten haben wir nicht benannt, weil wir dazu nicht verpflichtet sind. Weitere Angaben stehen im <a href="impressum.html">Impressum</a>.</p>
+
+  <h2 id="ueberblick">2. Das Wichtigste vorab</h2>
+  <ul>
+    <li>Diese Seiten setzen keine Cookies, laden nichts von fremden Servern und enthalten keine Analyse- oder Tracking-Werkzeuge.</li>
+    <li>Beim Aufruf verarbeitet unser Hoster GitHub technisch notwendige Daten wie deine IP-Adresse.</li>
+    <li>Auf Instagram verarbeitet Meta deine Daten. Für die Statistiken zu unserem Profil (Insights) sind wir mit Meta gemeinsam verantwortlich.</li>
+    <li>Wir veröffentlichen unsere Beiträge über die offizielle Instagram-Schnittstelle und rufen dort nur zusammengefasste Statistiken ab. Kommentare und Direktnachrichten beantworten wir von Hand.</li>
+  </ul>
+
+  <h2 id="hosting">3. Diese Webseiten: Hosting bei GitHub Pages</h2>
+  <p>Diese Seiten liegen bei GitHub Pages, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Wenn du eine Seite aufrufst, verarbeitet GitHub die Daten, die dein Browser technisch mitschickt: IP-Adresse, Datum und Uhrzeit, die aufgerufene Datei, Browser und Betriebssystem sowie die zuvor besuchte Seite. Nach eigenen Angaben speichert GitHub die IP-Adresse jedes Besuchs aus Sicherheitsgründen, auch wenn du nicht bei GitHub angemeldet bist (<a href="https://docs.github.com/de/pages/getting-started-with-github-pages/what-is-github-pages">GitHub-Dokumentation</a>). Wir selbst sehen diese Protokolle nicht.</p>
+  <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse: Die Seiten sollen sicher und stabil erreichbar sein.</p>
+  <p>Dabei werden Daten in die USA übermittelt. GitHub nimmt nach eigenen Angaben am EU-U.S. Data Privacy Framework teil. Für teilnehmende Unternehmen gilt der Angemessenheitsbeschluss der EU-Kommission vom 10. Juli 2023 (Art. 45 DSGVO). Wie lange GitHub die Daten speichert, steht in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+  <p>Im selben Speicher liegen auch die Bilder und Videos unserer Instagram-Beiträge. Sie werden dort kurz vor der Veröffentlichung abgelegt, damit Instagram sie abholen kann.</p>
+
+  <h2 id="instagram">4. Unser Instagram-Profil @floskelpower</h2>
+  <p>Wir betreiben das Profil <a href="https://www.instagram.com/floskelpower/">@floskelpower</a>. Anbieter von Instagram ist die Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland („Meta“). Wenn du unser Profil oder unsere Beiträge ansiehst, likest, kommentierst, teilst oder uns schreibst, verarbeitet Meta deine Daten in eigener Verantwortung. Welche Daten das sind und wofür Meta sie nutzt, steht in der <a href="https://privacycenter.instagram.com/policy">Datenschutzrichtlinie von Instagram</a>. Meta kann Daten auch in die USA übermitteln; die Meta Platforms, Inc. nimmt nach eigenen Angaben am EU-U.S. Data Privacy Framework teil.</p>
+
+  <h3>Statistiken (Insights)</h3>
+  <p>Meta stellt uns zu unserem Profil und unseren Beiträgen zusammengefasste Statistiken bereit, zum Beispiel Reichweite, Aufrufe, wie oft Beiträge gespeichert oder geteilt wurden, neue Follower, Profilaufrufe und grobe Angaben zu Herkunft und Alter unseres Publikums. Einzelne Personen können wir daraus nicht erkennen.</p>
+  <p>Für die Verarbeitung, aus der diese Statistiken entstehen, sind wir und Meta gemeinsam verantwortlich (Art. 26 DSGVO; EuGH, Urteil vom 5. Juni 2018, C-210/16; BVerwG, Urteil vom 11. September 2019, 6 C 15.18). Meta hat dazu eine <a href="https://www.facebook.com/legal/terms/page_controller_addendum">Vereinbarung über die gemeinsame Verantwortung für Insights</a> veröffentlicht. Darin übernimmt Meta die Hauptverantwortung dafür, dich zu informieren und deine Rechte zu erfüllen. Du kannst dich trotzdem auch an uns wenden; wir leiten deine Anfrage dann an Meta weiter.</p>
+  <p>Rechtsgrundlage für unseren Teil ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse: Wir wollen unser Buch und den Kanal bekannt machen und sehen, welche Beiträge ankommen.</p>
+
+  <h3>Anzeigen</h3>
+  <p>Zeitweise schalten wir Anzeigen über Meta. Dabei legen wir nur grobe Kriterien fest (Land, Mindestalter, Sprache, Themeninteressen); welche Personen die Anzeige sehen, entscheidet Meta. Wir erhalten nur zusammengefasste Auswertungen. Wir nutzen kein Meta-Pixel, laden keine Kundenlisten hoch und richten keine Anzeigen an Personen aus, die mit uns interagiert haben.</p>
+
+  <h2 id="api">5. Veröffentlichen über die Instagram-Schnittstelle</h2>
+  <p>Wir veröffentlichen unsere Beiträge über die offizielle Programmierschnittstelle (API) von Instagram. Dafür nutzen wir eine eigene Meta-App, die nur auf unser eigenes Profil zugreift. Über die Schnittstelle laden wir Bilder, Videos und Texte hoch und rufen die zusammengefassten Statistiken zu unseren Beiträgen und unserem Profil ab. Diese Zahlen speichern wir auf unserem eigenen Rechner, um zu sehen, welche Beiträge funktionieren. Sie enthalten keine Angaben zu einzelnen Personen.</p>
+  <p>Kommentare und Direktnachrichten verarbeiten wir nicht automatisiert. Wir lesen und beantworten sie von Hand in der Instagram-App. Wir erstellen keine Profile von Nutzerinnen und Nutzern, reichern keine Daten aus anderen Quellen an und treffen keine automatisierten Entscheidungen im Sinne von Art. 22 DSGVO. Ändert sich daran etwas, passen wir diese Erklärung vorher an.</p>
+  <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse: Beiträge planbar veröffentlichen und ihre Wirkung auswerten.</p>
+
+  <h2 id="kontakt">6. Wenn du uns schreibst</h2>
+  <p>Schreibst du uns per E-Mail, rufst du an oder schickst du uns eine Nachricht auf Instagram, verarbeiten wir deine Angaben (etwa Name, Kontaktdaten, Inhalt der Nachricht), um dir zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um einen Vertrag oder dessen Anbahnung geht, sonst Art. 6 Abs. 1 lit. f DSGVO (unser Interesse, Anfragen zu beantworten).</p>
+
+  <h2 id="ki">7. KI-Werkzeuge beim Schreiben</h2>
+  <p>Beim Entwerfen von Beitragstexten nutzen wir KI-Werkzeuge (derzeit Claude der Anthropic PBC, USA). Dort geben wir nur eigene Inhalte ein, etwa Texte aus unserem Buch, Entwürfe und zusammengefasste Statistiken. Personenbezogene Daten von dir oder anderen Nutzerinnen und Nutzern geben wir dort nicht ein. Jeder Beitrag wird vor der Veröffentlichung von einem Menschen geprüft und freigegeben.</p>
+
+  <h2 id="links">8. Links zu Amazon und anderen Seiten</h2>
+  <p>Unsere Seiten und unser Profil verlinken auf Amazon, wo es das Buch gibt. Erst wenn du einen solchen Link anklickst, verlässt du unsere Seite; ab dann gilt die Datenschutzerklärung des jeweiligen Anbieters. Unsere Amazon-Links sind keine Affiliate-Links, und wir erfahren nicht, wer über den Link etwas kauft.</p>
+
+  <h2 id="speicherdauer">9. Wie lange wir Daten speichern</h2>
+  <ul>
+    <li>Nachrichten und Kontaktanfragen: bis die Sache erledigt ist, darüber hinaus nur, wenn gesetzliche Aufbewahrungspflichten das verlangen.</li>
+    <li>Statistiken aus der Instagram-Schnittstelle: Das sind Zahlen ohne Personenbezug. Wir behalten sie, solange wir sie für die Auswertung unseres Kanals brauchen.</li>
+    <li>Protokolle bei GitHub und Daten bei Meta: nach den Regeln von GitHub und Meta (siehe deren Datenschutzerklärungen).</li>
+  </ul>
+
+  <h2 id="rechte">10. Deine Rechte</h2>
+  <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Eine formlose E-Mail an <a href="mailto:floskelpower@gmail.com">floskelpower@gmail.com</a> genügt. Wir antworten innerhalb eines Monats.</p>
+  <div class="box">
+    <p><strong>Widerspruchsrecht:</strong> Soweit wir Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeiten, kannst du dem jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben (Art. 21 Abs. 1 DSGVO). Dann verarbeiten wir diese Daten nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe nachweisen, die deine Interessen überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.</p>
+  </div>
+
+  <h2 id="loeschung">11. Löschung von Daten aus unserer Instagram-App</h2>
+  <p>Unsere Meta-App speichert keine Daten von Nutzerinnen und Nutzern, sondern nur zusammengefasste Statistiken zu unseren eigenen Beiträgen. Willst du trotzdem wissen, ob wir Daten über dich haben, oder ihre Löschung verlangen, schreib an <a href="mailto:floskelpower@gmail.com">floskelpower@gmail.com</a> mit dem Betreff „Datenlöschung“. Wir bestätigen die Löschung innerhalb eines Monats. Daten, die Meta selbst über dich speichert, verwaltest du in der <a href="https://accountscenter.instagram.com/">Kontenübersicht von Instagram</a>.</p>
+
+  <h2 id="aufsicht">12. Beschwerde bei der Aufsichtsbehörde</h2>
+  <p>Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). Für uns zuständig ist:</p>
+  <address>
+    Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz (LfDI RLP)<br>
+    Hintere Bleiche 34<br>
+    55116 Mainz<br>
+    <a href="https://www.datenschutz.rlp.de">www.datenschutz.rlp.de</a>
+  </address>
+
+  <p><em>Stand: Dezember 2026</em></p>
+</main>
+<footer>
+  <nav aria-label="Seiten">
+    <a href="index.html">Start</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html" aria-current="page">Datenschutz</a>
+  </nav>
+</footer>
+</body>
+</html>
